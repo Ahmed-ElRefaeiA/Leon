@@ -72,14 +72,6 @@ cd Leon
  
 For a better development experience, use the **Live Server** extension in VS Code.
  
-## 🗺️ Roadmap
- 
-- [ ] Click-based mobile menu (instead of hover)
-- [ ] Contact form
-- [ ] Scroll animations for sections
-- [ ] Dark mode
-- [ ] Replace placeholder text and projects with real content
- 
 ## 🤝 Contributing
  
 Suggestions and improvements are welcome. Feel free to open an issue or submit a pull request.
